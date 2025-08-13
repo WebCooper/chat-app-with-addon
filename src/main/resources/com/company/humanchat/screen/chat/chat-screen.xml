@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<window xmlns="http://jmix.io/schema/ui/window"
+        caption="msg://chatScreen.caption"
+>
+
+    <dialogMode height="600"
+                width="800"/>
+
+    <layout expand="scrollBox" spacing="true">
+        <vbox id="titleBox" stylename="jmix-main-titlebox">
+            <label id="titleLabel" stylename="jmix-main-title" value="msg://application.title"/>
+            <label id="subtitleLabel" stylename="jmix-main-subtitle" value="msg://application.subtitle"/>
+        </vbox>
+
+        <scrollBox id="scrollBox">
+            <vbox margin="true" spacing="true" width="100%">
+                <label value="Messaging Add-on Integration Demo" stylename="h2"/>
+
+                <groupBox caption="Create New Conversation" width="100%">
+                    <vbox spacing="true" width="100%">
+                        <textField id="subjectField" caption="Subject" width="100%"/>
+                        <textArea id="messageField" caption="Message" rows="3" width="100%"/>
+                        <button id="createConversationBtn" caption="Create Conversation &amp; Send Message"/>
+                    </vbox>
+                </groupBox>
+
+                <groupBox caption="Test Messaging Add-on">
+                    <vbox spacing="true">
+                        <label value="Click the button below to test the messaging add-on functionality:"/>
+                        <button id="testMessagingBtn" caption="Test Messaging Add-on"/>
+                    </vbox>
+                </groupBox>
+
+                <groupBox caption="Add-on Features Demonstrated">
+                    <vbox spacing="true">
+                        <label value="• Automatic database schema creation via Liquibase"/>
+                        <label value="• Entity integration with application User entity"/>
+                        <label value="• Service layer for messaging operations"/>
+                        <label value="• Conversation and message management"/>
+                        <label value="• Unread message tracking"/>
+                        <label value="• Menu integration (check the Messaging menu)"/>
+                    </vbox>
+                </groupBox>
+            </vbox>
+        </scrollBox>
+    </layout>
+</window>

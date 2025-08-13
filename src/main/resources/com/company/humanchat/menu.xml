@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<menu-config xmlns="http://jmix.io/schema/ui/menu">
+
+    <menu id="application" caption="msg://com.company.humanchat/menu.application" insertBefore="administration">
+        <item screen="User.browse" caption="msg://com.company.humanchat.screen.user/UserBrowse.caption"/>
+        <item screen="themeSettingsScreen" caption="msg://io.jmix.ui.app.themesettings/themeSettings.caption"/>
+        <item screen="ChatScreen" caption="msg://com.company.humanchat.screen.chat/chatScreen.caption"/>
+        <item screen="chat_Conversation.browse" caption="conversations"/>
+        <item screen="ChatTest" caption="msg://com.company.humanchat.screen.chattest/chatTest.caption"/>
+    </menu>
+
+</menu-config>

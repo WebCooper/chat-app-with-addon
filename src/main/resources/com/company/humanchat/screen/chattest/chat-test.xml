@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<window xmlns="http://jmix.io/schema/ui/window"
+        caption="msg://chatTest.caption">
+
+    <data>
+        <collection id="conversationsDc" class="com.company.chat.entity.Conversation"/>
+        <collection id="messagesDc" class="com.company.chat.entity.Message"/>
+    </data>
+    <layout spacing="true">
+        <hbox spacing="true">
+            <vbox spacing="true">
+                <label value="Create Conversation"/>
+                <textField id="subjectField" caption="Subject"/>
+                <textField id="participantIdsField" caption="Participant IDs (comma separated)"/>
+                <button id="createConversationBtn" caption="Create Conversation"/>
+
+                <label value="Send Message"/>
+                <textField id="conversationIdField" caption="Conversation ID"/>
+                <textField id="senderIdField" caption="Sender ID"/>
+                <textArea id="messageTextField" caption="Message"/>
+                <button id="sendMessageBtn" caption="Send Message"/>
+            </vbox>
+
+            <vbox spacing="true">
+                <label value="Load Conversations / Messages"/>
+                <textField id="userIdField" caption="User ID"/>
+                <button id="loadUserConversationsBtn" caption="Load User Conversations"/>
+                <button id="loadMessagesBtn" caption="Load Conversation Messages"/>
+                <table id="conversationsTable" dataContainer="conversationsDc" width="400px">
+                    <columns>
+                        <column id="id"/>
+                        <column id="subject"/>
+                        <column id="updateTs"/>
+                    </columns>
+                </table>
+                <table id="messagesTable" dataContainer="messagesDc" width="400px">
+                    <columns>
+                        <column id="id"/>
+                        <column id="text"/>
+                        <column id="sendTs"/>
+                        <column id="senderId"/>
+                    </columns>
+                </table>
+            </vbox>
+
+            <vbox spacing="true">
+                <label value="Read / Unread Actions"/>
+                <textField id="lastReadMessageIdField" caption="Last Read Message ID"/>
+                <button id="markAsReadBtn" caption="Mark as Read"/>
+                <button id="getUnreadCountBtn" caption="Get Unread Count"/>
+            </vbox>
+        </hbox>
+    </layout>
+</window>
